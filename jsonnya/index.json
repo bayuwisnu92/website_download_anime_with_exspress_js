@@ -1,0 +1,32 @@
+[
+    {
+        "nama" : "onepeace",
+        "gambar" : "image/onepeace.jpg",
+        "durasi" : "25 menit"
+    },
+    {
+        "nama" : "thebeginingafterend",
+        "gambar" : "image/thebeginingafterend.jpg",
+        "durasi" : "25 menit"
+    },
+    {
+        "nama" : "windbreake",
+        "gambar" : "image/windbreake.jpg",
+        "durasi" : "25 menit"
+    },
+    {
+        "nama" : "onepeace",
+        "gambar" : "image/onepeace.jpg",
+        "durasi" : "25 menit"
+    },
+    {
+        "nama" : "thebeginingafterend",
+        "gambar" : "image/thebeginingafterend.jpg",
+        "durasi" : "25 menit"
+    },
+    {
+        "nama" : "windbreake",
+        "gambar" : "image/windbreake.jpg",
+        "durasi" : "25 menit"
+    }
+]
